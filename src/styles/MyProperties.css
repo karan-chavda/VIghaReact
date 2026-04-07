@@ -1,0 +1,205 @@
+.myprops-main {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+/* Banner */
+.myprops-banner {
+  background-color: var(--color-primary);
+  width: 100%;
+  border-radius: var(--radius-2xl);
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  color: white;
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.myprops-banner-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+/* Tabs */
+.myprops-tabs {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.myprops-tab {
+  padding: 0.5rem 1.5rem;
+  border-radius: var(--radius-lg);
+  font-weight: 700;
+  font-size: 0.875rem;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-sans);
+  background: none;
+  color: var(--text-slate-500);
+}
+
+.myprops-tab.active {
+  background-color: rgba(15, 118, 110, 0.1);
+  color: var(--color-primary);
+}
+
+/* Empty Card */
+.myprops-empty-card {
+  background-color: var(--bg-white);
+  border-radius: var(--radius-2xl);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-slate-200);
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 400px;
+}
+
+.dark .myprops-empty-card {
+  background-color: #0f172a;
+  border-color: #1e293b;
+}
+
+.myprops-empty-icon {
+  width: 6rem;
+  height: 6rem;
+  background-color: var(--bg-slate-50);
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  color: var(--border-slate-300);
+  outline: 4px solid var(--bg-slate-50);
+  outline-offset: 0;
+}
+
+.dark .myprops-empty-icon {
+  background-color: #1e293b;
+}
+
+.myprops-empty-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.myprops-add-btn {
+  background-color: var(--color-primary);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-lg);
+  font-weight: 700;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  transition: background-color var(--transition-normal);
+}
+
+.myprops-add-btn:hover {
+  background-color: var(--color-primary-dark);
+}
+
+.myprops-add-icon {
+  transition: transform var(--transition-normal);
+}
+
+.myprops-add-btn:hover .myprops-add-icon {
+  transform: rotate(90deg);
+}
+
+/* Property Cards List */
+.myprops-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.myprops-card {
+  background: var(--bg-white);
+  border: 1px solid var(--border-slate-200);
+  border-radius: var(--radius-xl);
+  padding: 1.25rem;
+}
+
+.dark .myprops-card {
+  background: #0f172a;
+  border-color: #334155;
+}
+
+.myprops-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.75rem;
+}
+
+.myprops-card-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.myprops-card-location {
+  font-size: 0.8125rem;
+  color: var(--text-slate-500);
+  margin-top: 0.25rem;
+}
+
+.myprops-status {
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-full);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+.myprops-card-details {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  font-size: 0.8125rem;
+  color: var(--text-slate-500);
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border-slate-100);
+}
+
+.dark .myprops-card-details {
+  border-color: #334155;
+}
+
+.myprops-card-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.myprops-delete-btn {
+  padding: 0.375rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border: 1px solid var(--color-red-200);
+  background: var(--color-red-50);
+  color: var(--color-red-600);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  font-family: var(--font-sans);
+  transition: all 0.15s;
+}
+
+.myprops-delete-btn:hover {
+  background: var(--color-red-600);
+  color: white;
+}

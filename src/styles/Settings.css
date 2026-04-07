@@ -1,0 +1,101 @@
+.settings-main {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+/* Banner */
+.settings-banner {
+  background-color: var(--color-primary);
+  width: 100%;
+  border-radius: var(--radius-2xl);
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  color: white;
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.settings-banner-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+/* Settings List */
+.settings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.settings-item {
+  background-color: var(--bg-white);
+  padding: 1.25rem;
+  border-radius: var(--radius-2xl);
+  border: 1px solid var(--border-slate-200);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: background-color var(--transition-normal);
+}
+
+.dark .settings-item {
+  background-color: #1e293b;
+  border-color: #475569;
+}
+
+.settings-item.clickable {
+  cursor: pointer;
+}
+
+.settings-item.clickable:hover {
+  background-color: var(--bg-slate-50);
+}
+
+.dark .settings-item.clickable:hover {
+  background-color: rgba(71, 85, 105, 0.5);
+}
+
+.settings-item.disabled {
+  opacity: 0.7;
+  cursor: default;
+}
+
+.settings-item-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.settings-item-icon-box {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: var(--radius-lg);
+  background-color: rgba(15, 118, 110, 0.1);
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.settings-item-title {
+  font-weight: 700;
+  color: var(--text-slate-800);
+}
+
+.dark .settings-item-title {
+  color: white;
+}
+
+.settings-item-desc {
+  font-size: 0.75rem;
+  color: var(--text-slate-500);
+}
+
+.settings-item-arrow {
+  color: var(--text-slate-400);
+}

@@ -1,0 +1,279 @@
+.sell-page {
+  flex-grow: 1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 2.5rem 1rem;
+  padding-bottom: 96px;
+}
+
+/* Sell form fields */
+.sell-field-label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--text-slate-700);
+  margin-bottom: 0.25rem;
+}
+
+.dark .sell-field-label {
+  color: #cbd5e1;
+}
+
+.sell-select {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-slate-200);
+  background-color: var(--bg-white);
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+}
+
+.dark .sell-select {
+  background-color: #1e293b;
+  border-color: #475569;
+  color: white;
+}
+
+.sell-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-slate-200);
+  background-color: var(--bg-white);
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+}
+
+.sell-input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.1);
+}
+
+.dark .sell-input {
+  background-color: #1e293b;
+  border-color: #475569;
+  color: white;
+}
+
+.sell-textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-slate-200);
+  background-color: var(--bg-white);
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  resize: none;
+  min-height: 120px;
+}
+
+.dark .sell-textarea {
+  background-color: #1e293b;
+  border-color: #475569;
+  color: white;
+}
+
+.sell-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .sell-grid-2 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.sell-field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Step 3 - Table */
+.sell-table-wrapper {
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-slate-200);
+  overflow: hidden;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.sell-table {
+  width: 100%;
+  text-align: left;
+  border-collapse: collapse;
+}
+
+.sell-table thead {
+  background-color: var(--bg-slate-50);
+}
+
+.dark .sell-table thead {
+  background-color: #1e293b;
+}
+
+.sell-table th {
+  padding: 1rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--text-slate-500);
+}
+
+.sell-table th:last-child {
+  text-align: right;
+}
+
+.sell-table tbody {
+  background-color: var(--bg-white);
+}
+
+.dark .sell-table tbody {
+  background-color: #0f172a;
+}
+
+.sell-table tbody tr {
+  border-top: 1px solid var(--border-slate-100);
+}
+
+.sell-table td {
+  padding: 1rem;
+  font-size: 0.875rem;
+}
+
+.sell-table td:first-child {
+  font-weight: 700;
+}
+
+.sell-table td:last-child {
+  text-align: right;
+  font-weight: 700;
+}
+
+.sell-table-input {
+  width: 100%;
+  padding: 0.5rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-slate-300);
+  font-size: 0.75rem;
+  font-family: var(--font-sans);
+}
+
+.dark .sell-table-input {
+  background-color: #1e293b;
+  border-color: #475569;
+  color: white;
+}
+
+/* Total Banner */
+.sell-total-banner {
+  background-color: var(--color-primary);
+  border-radius: var(--radius-2xl);
+  padding: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  box-shadow: var(--shadow-lg);
+}
+
+.sell-total-left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.sell-total-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.sell-total-amount {
+  font-size: 1.875rem;
+  font-weight: 700;
+}
+
+/* Step 4 - Upload */
+.sell-upload-area {
+  border: 2px dashed var(--border-slate-300);
+  border-radius: var(--radius-2xl);
+  padding: 2rem;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color var(--transition-normal);
+}
+
+.sell-upload-area:hover {
+  background-color: var(--bg-slate-50);
+}
+
+.sell-upload-icon {
+  font-size: 2.25rem !important;
+  color: var(--text-slate-400);
+}
+
+.sell-upload-text {
+  font-weight: 700;
+  color: var(--text-slate-700);
+  margin-top: 0.5rem;
+}
+
+/* Step 4 - Features */
+.sell-features-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+}
+
+@media (min-width: 640px) {
+  .sell-features-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.sell-feature-item {
+  padding: 0.75rem;
+  border: 1px solid var(--border-slate-200);
+  border-radius: var(--radius-lg);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color var(--transition-normal);
+}
+
+.sell-feature-item:hover {
+  border-color: var(--color-primary);
+}
+
+.sell-feature-item.active {
+  border-color: var(--color-primary);
+  background-color: rgba(15, 118, 110, 0.05);
+  color: var(--color-primary);
+}
+
+/* Section titles for step 4 */
+.sell-section-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.sell-section-title .material-symbols-outlined {
+  color: var(--color-primary);
+}
+
+.sell-step4-body {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}

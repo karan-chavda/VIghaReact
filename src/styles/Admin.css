@@ -1,0 +1,389 @@
+/* ===== Admin Panel Styles ===== */
+
+.admin-main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+.admin-banner {
+  background: linear-gradient(135deg, var(--color-primary), #0d5a54);
+  border-radius: var(--radius-2xl);
+  padding: 1.5rem 2rem;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.admin-banner-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.admin-banner-desc {
+  font-size: 0.875rem;
+  opacity: 0.85;
+  margin-top: 0.25rem;
+}
+
+/* Tabs */
+.admin-tabs {
+  display: flex;
+  gap: 0.25rem;
+  background: var(--bg-white);
+  border-radius: var(--radius-lg);
+  padding: 0.25rem;
+  border: 1px solid var(--border-slate-200);
+  margin-bottom: 1.5rem;
+  overflow-x: auto;
+}
+
+.admin-tab {
+  flex: 1;
+  padding: 0.625rem 1rem;
+  border: none;
+  background: none;
+  cursor: pointer;
+  border-radius: var(--radius-md);
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-slate-500);
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.admin-tab.active {
+  background: var(--color-primary);
+  color: white;
+}
+
+.dark .admin-tabs {
+  background: #0f172a;
+  border-color: #334155;
+}
+
+/* Stats Grid */
+.admin-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 1rem;
+}
+
+.admin-stat-card {
+  background: var(--bg-white);
+  border: 1px solid var(--border-slate-200);
+  border-radius: var(--radius-xl);
+  padding: 1.25rem;
+  text-align: center;
+}
+
+.dark .admin-stat-card {
+  background: #0f172a;
+  border-color: #334155;
+}
+
+.admin-stat-icon {
+  font-size: 24px;
+  color: var(--color-primary);
+  margin-bottom: 0.5rem;
+}
+
+.admin-stat-value {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--text-dark);
+}
+
+.admin-stat-label {
+  font-size: 0.75rem;
+  color: var(--text-slate-500);
+  margin-top: 0.25rem;
+}
+
+/* Section */
+.admin-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Search */
+.admin-search {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-slate-200);
+  background: var(--bg-white);
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  color: var(--text-dark);
+}
+
+.admin-search:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.1);
+}
+
+.dark .admin-search {
+  background: #0f172a;
+  border-color: #475569;
+  color: var(--text-dark);
+}
+
+.admin-filters-row {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.admin-filters-row .admin-search {
+  flex: 1;
+}
+
+.admin-filter-select {
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-slate-200);
+  background: var(--bg-white);
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  color: var(--text-dark);
+  cursor: pointer;
+  min-width: 130px;
+}
+
+.dark .admin-filter-select {
+  background: #0f172a;
+  border-color: #475569;
+  color: var(--text-dark);
+}
+
+/* Table */
+/* MODIFIED — position:relative so the scroll-affordance ::after pseudo can anchor */
+.admin-table-wrapper {
+  overflow-x: auto;
+  background: var(--bg-white);
+  border: 1px solid var(--border-slate-200);
+  border-radius: var(--radius-xl);
+  position: relative;
+}
+
+/* ADDED — soft right-edge gradient that hints at horizontal overflow */
+.admin-table-wrapper::after {
+  content: '';
+  position: absolute;
+  top: 0; right: 0; bottom: 0;
+  width: 24px;
+  pointer-events: none;
+  background: linear-gradient(to right, transparent, rgba(0, 0, 0, 0.06));
+  border-top-right-radius: var(--radius-xl);
+  border-bottom-right-radius: var(--radius-xl);
+}
+
+.dark .admin-table-wrapper {
+  background: #0f172a;
+  border-color: #334155;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8125rem;
+}
+
+/* MODIFIED — tighter padding so more columns fit */
+.admin-table th {
+  text-align: left;
+  padding: 0.5rem 0.75rem;
+  font-weight: 700;
+  color: var(--text-slate-500);
+  border-bottom: 1px solid var(--border-slate-200);
+  white-space: nowrap;
+}
+
+.dark .admin-table th {
+  border-color: #334155;
+}
+
+/* MODIFIED — same tighter padding on body cells */
+.admin-table td {
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid var(--border-slate-100);
+  color: var(--text-dark);
+  white-space: nowrap;
+  vertical-align: top;
+}
+
+/* ADDED — secondary line shown under primary value in combined cells */
+.admin-cell-sub {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--text-slate-500);
+  margin-top: 0.125rem;
+  font-weight: 400;
+}
+
+.dark .admin-table td {
+  border-color: #1e293b;
+}
+
+.admin-table tbody tr:hover {
+  background: var(--bg-slate-50);
+}
+
+.dark .admin-table tbody tr:hover {
+  background: #1e293b;
+}
+
+/* Badges */
+.admin-role-badge {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-full);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.role-buyer { background: #dbeafe; color: #1e40af; }
+.role-broker { background: #d1fae5; color: #065f46; }
+.role-admin { background: #fef3c7; color: #92400e; }
+
+.dark .role-buyer { background: #1e3a5f; color: #93c5fd; }
+.dark .role-broker { background: #064e3b; color: #6ee7b7; }
+.dark .role-admin { background: #78350f; color: #fcd34d; }
+
+.admin-status-badge, .status-active, .status-sold, .status-hidden {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-full);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.status-active { background: #d1fae5; color: #065f46; }
+.status-sold { background: #dbeafe; color: #1e40af; }
+.status-hidden { background: #fef2f2; color: #991b1b; }
+.status-pending { background: #fef3c7; color: #92400e; }
+.status-rejected { background: #fee2e2; color: #991b1b; }
+
+.dark .status-active { background: #064e3b; color: #6ee7b7; }
+.dark .status-sold { background: #1e3a5f; color: #93c5fd; }
+.dark .status-hidden { background: #7f1d1d; color: #fca5a5; }
+.dark .status-pending { background: #78350f; color: #fcd34d; }
+.dark .status-rejected { background: #7f1d1d; color: #fca5a5; }
+
+/* Action Buttons */
+.admin-actions {
+  display: flex;
+  gap: 0.375rem;
+}
+
+.admin-btn-hide, .admin-btn-sold, .admin-btn-unhide {
+  padding: 0.375rem;
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s;
+}
+
+.admin-btn-hide {
+  background: #fef2f2;
+  color: #ef4444;
+}
+
+.admin-btn-hide:hover { background: #fecaca; }
+
+.admin-btn-sold {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.admin-btn-sold:hover { background: #bfdbfe; }
+
+.admin-btn-unhide {
+  background: #d1fae5;
+  color: #059669;
+}
+
+.admin-btn-unhide:hover { background: #a7f3d0; }
+
+.dark .admin-btn-hide { background: #7f1d1d; color: #fca5a5; }
+.dark .admin-btn-sold { background: #1e3a5f; color: #93c5fd; }
+.dark .admin-btn-unhide { background: #064e3b; color: #6ee7b7; }
+
+/* Activity Logs */
+.admin-logs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.admin-log-item {
+  display: flex;
+  gap: 0.75rem;
+  padding: 1rem;
+  background: var(--bg-white);
+  border: 1px solid var(--border-slate-200);
+  border-radius: var(--radius-lg);
+}
+
+.dark .admin-log-item {
+  background: #0f172a;
+  border-color: #334155;
+}
+
+.admin-log-icon {
+  width: 36px;
+  height: 36px;
+  background: var(--color-primary-light);
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.admin-log-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.admin-log-action {
+  font-weight: 700;
+  font-size: 0.8125rem;
+  color: var(--text-dark);
+}
+
+.admin-log-detail {
+  font-size: 0.8125rem;
+  color: var(--text-slate-500);
+  margin-top: 0.125rem;
+}
+
+.admin-log-meta {
+  font-size: 0.75rem;
+  color: var(--text-slate-400);
+  margin-top: 0.375rem;
+}
+
+.admin-empty {
+  text-align: center;
+  padding: 2rem;
+  color: var(--text-slate-400);
+  font-size: 0.875rem;
+}
+
+@media (max-width: 600px) {
+  .admin-filters-row {
+    flex-direction: column;
+  }
+}

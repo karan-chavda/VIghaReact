@@ -1,0 +1,404 @@
+.buy-page {
+  flex-grow: 1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 2.5rem 1rem;
+  padding-bottom: 96px;
+}
+
+/* Select Wrapper */
+.buy-select-wrapper {
+  position: relative;
+}
+
+.buy-select-wrapper .buy-select-icon {
+  position: absolute;
+  top: 50%;
+  right: 0.75rem;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: var(--text-slate-500);
+}
+
+/* Step 1 Specifics */
+.buy-field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.buy-field-label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--text-slate-700);
+  margin-bottom: 0.5rem;
+}
+
+.dark .buy-field-label {
+  color: #cbd5e1;
+}
+
+.buy-field-label .required {
+  color: var(--color-red-500);
+}
+
+.buy-select {
+  width: 100%;
+  padding: 0.75rem 2.5rem 0.75rem 1rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-slate-200);
+  background-color: var(--bg-white);
+  color: var(--text-slate-700);
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  appearance: none;
+}
+
+.buy-select:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.1);
+}
+
+.dark .buy-select {
+  background-color: #1e293b;
+  border-color: #475569;
+  color: #e2e8f0;
+}
+
+.buy-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-slate-200);
+  background-color: var(--bg-white);
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+}
+
+.buy-input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.1);
+}
+
+.dark .buy-input {
+  background-color: #1e293b;
+  border-color: #475569;
+  color: white;
+}
+
+.buy-textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-slate-200);
+  background-color: var(--bg-white);
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  resize: none;
+}
+
+.buy-textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.1);
+}
+
+.dark .buy-textarea {
+  background-color: #1e293b;
+  border-color: #475569;
+}
+
+.buy-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .buy-grid-2 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Step 3 Specifics */
+.buy-section-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.buy-section-icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid;
+}
+
+.buy-section-icon.emerald {
+  background-color: var(--color-emerald-50);
+  color: var(--color-emerald-600);
+  border-color: var(--color-emerald-100);
+}
+
+.dark .buy-section-icon.emerald {
+  background-color: rgba(5, 150, 105, 0.1);
+  color: #34d399;
+  border-color: rgba(5, 150, 105, 0.15);
+}
+
+.buy-section-icon.blue {
+  background-color: var(--color-blue-50);
+  color: var(--color-blue-600);
+  border-color: var(--color-blue-100);
+}
+
+.buy-section-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--text-slate-800);
+}
+
+.dark .buy-section-title {
+  color: white;
+}
+
+.buy-section-subtitle {
+  font-size: 0.75rem;
+  color: var(--text-slate-500);
+}
+
+.buy-grid-3 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .buy-grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.buy-area-select {
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-slate-300);
+  font-size: 0.875rem;
+  font-weight: 700;
+  font-family: var(--font-sans);
+}
+
+.dark .buy-area-select {
+  background-color: #1e293b;
+  border-color: #475569;
+  color: white;
+}
+
+.buy-price-wrapper {
+  position: relative;
+}
+
+.buy-price-symbol {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  padding-left: 0.75rem;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  color: var(--text-slate-500);
+  font-size: 0.875rem;
+}
+
+.buy-price-input {
+  width: 100%;
+  padding: 0.75rem 1rem 0.75rem 2rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-slate-300);
+  font-family: var(--font-sans);
+}
+
+.dark .buy-price-input {
+  background-color: #1e293b;
+  border-color: #475569;
+  color: white;
+}
+
+.buy-divider {
+  border: none;
+  border-top: 1px solid var(--border-slate-100);
+  margin: 0;
+}
+
+.dark .buy-divider {
+  border-color: #1e293b;
+}
+
+/* Step 4 Specifics */
+.buy-step4-section {
+  margin-bottom: 2rem;
+}
+
+.buy-step4-section:last-child {
+  margin-bottom: 0;
+}
+
+.buy-step4-section-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--text-slate-800);
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.dark .buy-step4-section-title {
+  color: #f1f5f9;
+}
+
+.buy-step4-section-title .material-symbols-outlined {
+  color: var(--color-primary);
+}
+
+/* Road Options */
+.buy-road-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .buy-road-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.buy-road-option {
+  cursor: pointer;
+  position: relative;
+}
+
+.buy-road-option input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+}
+
+.buy-road-option-inner {
+  padding: 1rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-slate-200);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  transition: all var(--transition-normal);
+}
+
+.buy-road-option input:checked + .buy-road-option-inner {
+  border-color: var(--color-primary);
+  background-color: rgba(15, 118, 110, 0.05);
+}
+
+.buy-road-icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-slate-100);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-slate-500);
+}
+
+.dark .buy-road-icon {
+  background-color: #475569;
+}
+
+.buy-road-label {
+  font-weight: 700;
+  font-size: 0.875rem;
+  color: var(--text-slate-800);
+}
+
+.dark .buy-road-label {
+  color: white;
+}
+
+/* Features Grid */
+.buy-features-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+}
+
+@media (min-width: 640px) {
+  .buy-features-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.buy-feature-option {
+  cursor: pointer;
+}
+
+.buy-feature-option input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+}
+
+.buy-feature-label {
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-slate-200);
+  text-align: center;
+  font-size: 0.875rem;
+  font-weight: 700;
+  transition: all var(--transition-normal);
+  display: block;
+}
+
+.buy-feature-option input:checked + .buy-feature-label {
+  border-color: var(--color-primary);
+  background-color: rgba(15, 118, 110, 0.05);
+}
+
+/* Notes Textarea */
+.buy-notes-textarea {
+  width: 100%;
+  border-radius: var(--radius-2xl);
+  border: 1px solid var(--border-slate-200);
+  min-height: 140px;
+  padding: 1rem;
+  font-size: 0.875rem;
+  font-family: var(--font-sans);
+  resize: none;
+}
+
+.dark .buy-notes-textarea {
+  background-color: #1e293b;
+  border-color: #475569;
+  color: white;
+}
+
+/* Step form body spacing for step 4 */
+.buy-step4-body {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}

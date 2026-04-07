@@ -1,0 +1,12 @@
+.custom-card {
+  background-color: var(--bg-white);
+  border-radius: var(--radius-2xl);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-slate-200);
+  overflow: hidden;
+}
+
+.dark .custom-card {
+  background-color: #0f172a;
+  border-color: #1e293b;
+}

@@ -1,0 +1,216 @@
+.matches-main {
+  flex-grow: 1;
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+/* Banner */
+.matches-banner {
+  background-color: var(--color-primary);
+  width: 100%;
+  border-radius: var(--radius-2xl);
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  color: white;
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.matches-banner-left {
+  position: relative;
+  z-index: 10;
+}
+
+.matches-banner-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.matches-banner-desc {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.875rem;
+}
+
+.matches-counter {
+  background-color: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(4px);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
+}
+
+.matches-counter-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  opacity: 0.8;
+  display: block;
+}
+
+.matches-counter-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+/* Empty Card */
+.matches-empty-card {
+  background-color: var(--bg-white);
+  border-radius: var(--radius-2xl);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-slate-200);
+  overflow: hidden;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.dark .matches-empty-card {
+  background-color: #0f172a;
+  border-color: #1e293b;
+}
+
+.matches-empty-icon {
+  width: 6rem;
+  height: 6rem;
+  background-color: var(--bg-slate-50);
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  color: var(--border-slate-300);
+}
+
+.dark .matches-empty-icon {
+  background-color: #1e293b;
+}
+
+.matches-empty-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-slate-800);
+  margin-bottom: 0.5rem;
+}
+
+.dark .matches-empty-title {
+  color: white;
+}
+
+.matches-empty-desc {
+  color: var(--text-slate-500);
+  text-align: center;
+  max-width: 28rem;
+  margin-bottom: 2rem;
+}
+
+.matches-create-btn {
+  background-color: var(--color-primary);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-lg);
+  font-weight: 700;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: background-color var(--transition-normal);
+}
+
+.matches-create-btn:hover {
+  background-color: var(--color-primary-dark);
+}
+
+.matches-create-icon {
+  transition: transform var(--transition-normal);
+}
+
+.matches-create-btn:hover .matches-create-icon {
+  transform: rotate(90deg);
+}
+
+/* Match Cards */
+.matches-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.match-card {
+  background: var(--bg-white);
+  border: 1px solid var(--border-slate-200);
+  border-radius: var(--radius-xl);
+  padding: 1.25rem;
+  transition: border-color 0.2s;
+}
+
+.dark .match-card {
+  background: #0f172a;
+  border-color: #334155;
+}
+
+.match-card:hover {
+  border-color: var(--color-primary);
+}
+
+.match-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.match-card-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.match-score {
+  font-weight: 800;
+  font-size: 0.875rem;
+}
+
+.match-card-details {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  font-size: 0.8125rem;
+  color: var(--text-slate-500);
+  margin-bottom: 0.75rem;
+}
+
+.match-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.75rem;
+}
+
+.match-broker {
+  color: var(--text-slate-400);
+}
+
+.match-status {
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-full);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.match-status.status-active { background: #d1fae5; color: #065f46; }
+.match-status.status-sold { background: #dbeafe; color: #1e40af; }
+.match-status.status-hidden { background: #fef2f2; color: #991b1b; }
+
+.dark .match-status.status-active { background: #064e3b; color: #6ee7b7; }
+.dark .match-status.status-sold { background: #1e3a5f; color: #93c5fd; }
+.dark .match-status.status-hidden { background: #7f1d1d; color: #fca5a5; }

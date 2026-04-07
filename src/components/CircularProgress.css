@@ -1,0 +1,9 @@
+/* CircularProgress styles are in global.css */
+/* This file exists for component-level import consistency */
+.circular-progress {
+  box-shadow: var(--shadow-sm);
+}
+
+.dark .circular-progress span {
+  color: white;
+}

@@ -1,0 +1,6 @@
+node_modules/
+.env
+
+# Property photo uploads — keep folder, ignore content
+uploads/properties/*
+!uploads/properties/.gitkeep

@@ -188,3 +188,4 @@ CREATE TABLE IF NOT EXISTS location_import_runs (
 --     node setup.js
 -- It generates a fresh bcrypt hash at runtime and inserts the row.
 -- Default credentials:  admin@vigha.com / admin123
+

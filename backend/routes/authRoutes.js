@@ -10,3 +10,4 @@ router.get('/profile', verifyToken, getProfile);
 router.put('/change-password', verifyToken, changePassword);
 
 module.exports = router;
+

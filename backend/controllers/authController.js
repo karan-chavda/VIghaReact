@@ -185,3 +185,4 @@ async function changePassword(req, res) {
 }
 
 module.exports = { register, login, getProfile, changePassword };
+

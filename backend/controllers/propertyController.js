@@ -478,3 +478,4 @@ module.exports = {
   searchProperties, updateProperty, deleteProperty, getTimeAgo,
   uploadPropertyImages, getPropertyById, requestContact
 };
+

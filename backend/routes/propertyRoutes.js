@@ -39,3 +39,4 @@ router.put('/:id', verifyToken, updateProperty);
 router.delete('/:id', verifyToken, deleteProperty);
 
 module.exports = router;
+

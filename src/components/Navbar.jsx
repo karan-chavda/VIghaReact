@@ -25,3 +25,4 @@ const Navbar = ({ toggleDarkMode, isDark }) => {
 };
 
 export default Navbar;
+

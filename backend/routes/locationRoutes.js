@@ -14,3 +14,4 @@ router.get('/subdistricts', getSubdistricts);
 router.get('/places', getPlaces);
 
 module.exports = router;
+

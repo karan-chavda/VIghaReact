@@ -113,3 +113,4 @@ async function getPlaces(req, res) {
 }
 
 module.exports = { getStates, getDistricts, getSubdistricts, getPlaces };
+

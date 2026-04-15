@@ -79,3 +79,4 @@ const SellStep2 = () => {
 };
 
 export default SellStep2;
+

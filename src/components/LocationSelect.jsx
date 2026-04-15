@@ -322,3 +322,4 @@ const LocationSelect = ({ variant = 'buy', value, onChange }) => {
 };
 
 export default LocationSelect;
+

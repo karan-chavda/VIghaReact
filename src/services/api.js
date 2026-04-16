@@ -262,3 +262,4 @@ export async function adminDeleteProperty(id) {
 export async function adminUpdateOwnProfile(fields) {
   return apiCall('/admin/profile', 'PUT', fields);
 }
+

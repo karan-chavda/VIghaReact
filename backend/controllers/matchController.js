@@ -48,3 +48,4 @@ async function getMatchStats(req, res) {
 }
 
 module.exports = { getMyMatches, getMatchStats };
+

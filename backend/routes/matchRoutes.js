@@ -8,3 +8,4 @@ router.get('/', verifyToken, getMyMatches);
 router.get('/stats', verifyToken, getMatchStats);
 
 module.exports = router;
+

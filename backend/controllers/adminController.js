@@ -380,3 +380,4 @@ module.exports = {
   changeUserRole, setUserActive, deleteUser, updateAdminProfile,
   getAllMatches
 };
+

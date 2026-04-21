@@ -44,3 +44,4 @@ router.delete('/user/:id',      deleteUser);
 router.put('/profile', updateAdminProfile);
 
 module.exports = router;
+

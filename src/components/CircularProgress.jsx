@@ -15,3 +15,4 @@ const CircularProgress = ({ step, total }) => {
 };
 
 export default CircularProgress;
+
